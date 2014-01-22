@@ -1,1 +1,0 @@
-Nu er vi i gang
