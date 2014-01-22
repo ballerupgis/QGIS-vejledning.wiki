@@ -36,3 +36,13 @@ Vælg ’Projekt’ menu, og derefter ’Gem som...’
 >TIP: Det er god arbejdsgang at gemme et projekt før man begynder at arbejde i det - så har systemet mulighed for at danne en backup i tilfælde af nedbryd.
 
 **Husk at gemme regelmæssigt mens du arbejder.**
+
+####4. Navigation
+Før du går videre med opbygning af kortet, får du en introduktion til nogle af de mange navigationsmuligheder i QGIS.
+
+**Panorér:**
+Vælg ’Berør, zoom og panorér’ væktøjet. Klik og hold knappen ned et sted i kortvinduet og bevæge musen for at flytte kortet.
+![panorer](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/Panorer.jpg)
+
+Zoom:
+ Med ’Berør, zoom og panorér’ væktøjet, kan du bruge musens scrollknap for at zoom ind og ud. Hvis du ikke har en scroll knap, kan du vælge ’zoom ind’ eller ’zoom ud’ værktøjerne, og klik på kortet for at zoome.
