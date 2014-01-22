@@ -21,4 +21,8 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 
 >**Kort:** En sammensætning af lag som giver en grafisk repræsentation af data, tilknyttet geografi (dvs, på Frederiksberg)
 
+####1 Åbn ’QGIS Desktop’
+
+Klik på ikonet på skrivebordet eller i menuen start
+
 ![Start QGIS](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/start_qgis.png)
