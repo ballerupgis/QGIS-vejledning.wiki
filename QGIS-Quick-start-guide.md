@@ -37,6 +37,9 @@ Vælg ’Projekt’ menu, og derefter ’Gem som...’
 
 **Husk at gemme regelmæssigt mens du arbejder.**
 
+####3. Indlejr et baggrundskort
+Mangler beskrivelse
+
 ####4. Navigation
 Før du går videre med opbygning af kortet, får du en introduktion til nogle af de mange navigationsmuligheder i QGIS.
 
