@@ -1,5 +1,3 @@
-QGIS quick start guide
-
 Indhold:
 I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. Helt konkret vil du lære at:
 + Oprette et nyt projekt (kort)
