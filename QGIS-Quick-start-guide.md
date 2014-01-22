@@ -7,5 +7,14 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 + Tilføje etiketter
 + Oprette en printskabelon
 + Printe som pdf
-I løbet af guiden vil der være blå temabokse, som forklarer specifikke emner mere dybtgående. Du behøver ikke læse disse, men de kan være med til at øge din forståelse for QGIS og GIS generelt.
 
+I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emner mere dybtgående. Du behøver ikke læse disse, men de kan være med til at øge din forståelse for QGIS og GIS generelt.
+
+
+> Vigtige QGIS begreber
+Projekt: Et QGISprojekt er en fil som fortæller programmet hvad det skal vise når det åbner. Det indeholder ikke selv kortdata, men information om hvor QGIS skal finde det (f.eks. R-drev), og hvordan det skal styles (f.eks. blå prikker), og meget mere. Det er denne filtype du vil gemme til og åbne fra, når du arbejder med QGIS.
+Lag: Eller datalag eller kortlag. Et element, eller samling af elementer som vises i QGIS, og kan redigeres. F.eks. et punktlag med træer.
+Attributtabel: En (excel-lignende) tabel som indeholder lagets data (f.eks. adresse, navn, antal osv). Her er det muligt at ændre, tilføje eller fjerne data, samt lave mere komplekse beregninger.
+Kort: En sammensætning af lag som giver en grafisk repræsentation af data, tilknyttet geografi (dvs, på Frederiksberg)
+
+![Start QGIS](filer/1 Quick start guide/2013-07-23 13_35_15-QGIS 6227475 - Quick start.jpg)
