@@ -1,7 +1,7 @@
 Indhold:
 I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. Helt konkret vil du lære at:
-1. [Oprette et nyt projekt (kort)](#nytprojekt)
 
+1. [Oprette et nyt projekt (kort)](#nytprojekt)
 2. [Indlejre et eksisterende kort som baggrund] (#baggrundskort)
 
 3. Åbne flere typer datalag
