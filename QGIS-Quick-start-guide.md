@@ -1,6 +1,6 @@
 Indhold:
 I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. Helt konkret vil du lære at:
-+ Oprette et nyt projekt (kort)
++ [Oprette et nyt projekt (kort)](#nytprojekt)
 + Indlejre et eksisterende kort som baggrund
 + Åbne flere typer datalag
 + Ændre stil på lagene
@@ -20,6 +20,8 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 >**Attributtabel:** En (excel-lignende) tabel som indeholder lagets data (f.eks. adresse, navn, antal osv). Her er det muligt at ændre, tilføje eller fjerne data, samt lave mere komplekse beregninger.
 
 >**Kort:** En sammensætning af lag som giver en grafisk repræsentation af data, tilknyttet geografi (dvs, på Frederiksberg)
+
+<a name="nytprojekt" />
 
 ####1 Åbn ’QGIS Desktop’
 
