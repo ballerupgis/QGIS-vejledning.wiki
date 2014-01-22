@@ -3,9 +3,7 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 
 1. [Oprette et nyt projekt (kort)](#nytprojekt)
 2. [Indlejre et eksisterende kort som baggrund] (#baggrundskort)
-
 3. Åbne flere typer datalag
-
 4. Ændre stil på lagene
 
 5. Tilføje etiketter
