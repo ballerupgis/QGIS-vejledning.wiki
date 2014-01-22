@@ -17,4 +17,4 @@ Lag: Eller datalag eller kortlag. Et element, eller samling af elementer som vis
 Attributtabel: En (excel-lignende) tabel som indeholder lagets data (f.eks. adresse, navn, antal osv). Her er det muligt at ændre, tilføje eller fjerne data, samt lave mere komplekse beregninger.
 Kort: En sammensætning af lag som giver en grafisk repræsentation af data, tilknyttet geografi (dvs, på Frederiksberg)
 
-![Start QGIS](../tree/master/filer/1 Quick start guide/2013-07-23 13_35_15-QGIS 6227475 - Quick start.jpg)
+![Start QGIS](tree/master/filer/1 Quick start guide/2013-07-23 13_35_15-QGIS 6227475 - Quick start.jpg)
