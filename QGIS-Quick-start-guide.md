@@ -26,3 +26,13 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 Klik på ikonet på skrivebordet eller i menuen start
 
 ![Start QGIS](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/start_qgis.png)
+
+####2. Gem filen med et sigende navn.
+
+Vælg ’Projekt’ menu, og derefter ’Gem som...’
+
+![gem som](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/gem_som.jpg)
+
+>TIP: Det er god arbejdsgang at gemme et projekt før man begynder at arbejde i det - så har systemet mulighed for at danne en backup i tilfælde af nedbryd.
+
+**Husk at gemme regelmæssigt mens du arbejder.**
