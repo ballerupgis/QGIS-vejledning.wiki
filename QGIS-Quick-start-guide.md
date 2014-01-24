@@ -29,13 +29,13 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 
 Klik på ikonet på skrivebordet eller i menuen start
 
-![Start QGIS](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/start_qgis.png)
+![Start QGIS](https://raw.github.com/kosgis/QGIS-vejledning/master/vejlednings-skaermdumps/1%20Quick%20start%20guide/start_qgis.png)
 
 ####2. Gem filen med et sigende navn.
 
 Vælg ’Projekt’ menu, og derefter ’Gem som...’
 
-![gem som](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/gem_som.jpg)
+![gem som](https://raw.github.com/kosgis/QGIS-vejledning/master/vejlednings-skaermdumps/1%20Quick%20start%20guide/gem_som.jpg)
 
 >TIP: Det er god arbejdsgang at gemme et projekt før man begynder at arbejde i det - så har systemet mulighed for at danne en backup i tilfælde af nedbryd.
 
@@ -51,9 +51,9 @@ Før du går videre med opbygning af kortet, får du en introduktion til nogle a
 **Panorér:**
 Vælg ’Berør, zoom og panorér’ væktøjet. Klik og hold knappen ned et sted i kortvinduet og bevæge musen for at flytte kortet.
 
-![panorer](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/Panorer.jpg)
+![panorer](https://raw.github.com/kosgis/QGIS-vejledning/master/vejlednings-skaermdumps/1%20Quick%20start%20guide/Panorer.jpg)
 
 **Zoom:**
 Med ’Berør, zoom og panorér’ væktøjet, kan du bruge musens scrollknap for at zoom ind og ud. Hvis du ikke har en scroll knap, kan du vælge ’zoom ind’ eller ’zoom ud’ værktøjerne, og klik på kortet for at zoome.
 
-![zoom](https://raw.github.com/kosgis/QGIS-vejledning/master/filer/1%20Quick%20start%20guide/zoom.jpg)
+![zoom](https://raw.github.com/kosgis/QGIS-vejledning/master/vejlednings-skaermdumps/1%20Quick%20start%20guide/zoom.jpg)
