@@ -29,7 +29,7 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 
 Klik på ikonet på skrivebordet eller i menuen start
 
-![Start QGIS](images/start_qgis.png)
+![Start QGIS](images/1_Quick_start_guide/start_qgis.png)
 
 ####2. Gem filen med et sigende navn.
 
