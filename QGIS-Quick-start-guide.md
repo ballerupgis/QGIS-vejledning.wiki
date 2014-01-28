@@ -4,8 +4,8 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 1. [Oprette et nyt projekt (kort)](#nytprojekt)
 2. [Indlejre et eksisterende kort som baggrund](#baggrundskort)
 3. [Navigere i kortvinduet](#navigation)
-4. Åbne flere typer datalag
-4. Ændre stil på lagene
+4. [Åbne datalag](#tilføjlag)
+4. [Ændre stil på lagene](#stil)
 5. Tilføje etiketter
 6. Oprette en printskabelon
 7. Printe som pdf
@@ -30,23 +30,29 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 + Ved at ændre i det oprindelige kort, vises ændringerne automatisk i alle projekter som har kortet indlejret.
 ***
 
+<a name="nytprojekt"></a>
 
-####1 Åbn ’QGIS Desktop’ <a name="nytprojekt"></a>
+###1 Åbn ’QGIS Desktop’ 
 
 **a.** Klik på ikonet på skrivebordet eller i menuen start  
 ![Start QGIS](images/1_Quick_start_guide/start_qgis.png)
 
-####2. Gem filen med et sigende navn.
+---
 
-**a.** Vælg ’Projekt’ menu, og derefter ’Gem som...’  
+###2. Gem filen
+
+**a.** Vælg ’Projekt’ menu, og derefter ’Gem som...’. Giv filen et sigende navn.  
 ![gem som](images/1_Quick_start_guide/gem_som.jpg)
 
 >TIP: Det er god arbejdsgang at gemme et projekt før man begynder at arbejde i det - så har systemet mulighed for at danne en backup i tilfælde af nedbryd.
 
 **Husk at gemme regelmæssigt mens du arbejder.**
 
+<a name="baggrundskort"></a>
 
-####3. Indlejr et baggrundskort <a name="baggrundskort"></a>
+---
+
+###3. Indlejr et baggrundskort 
 Vi i IT og GIS har skabt baggrundskort til forskellige formål, for
 at gøre jeres arbejdsprocesser hurtigere og nemmere.
 Disse kan bruges som færdiglavede kort, som baggrund
@@ -83,7 +89,11 @@ Nu har du et gråt kort over Frederiksberg synligt i ’kortvinduet’, og en la
 
 >Husk: indlejrede lag kan ikke redigeres. Navnene på indlejrede lag i lagvinduet er altid kursive, så man kan skelne mellem dem og redigerebare lag.
 
-####4. Navigation <a name="navigation"></a>
+<a name="navigation"></a>
+
+---
+
+###4. Navigation 
 
 Før du går videre med opbygning af kortet, får du en introduktion til nogle af de mange navigationsmuligheder i QGIS.
 
@@ -117,4 +127,124 @@ Så passer zoom automatisk til et niveau hvor hele gruppen, eller hele laget kan
 
 **i.** Klik på ’x’ for at gøre et lag eller gruppe usynlig i kortvinduet.  
 ![lagvinduet](images/1_Quick_start_guide/lagvinduet.jpg)
+
+---
+<a name="tilføjlag"></a>
+
+###5. Tilføj lag
+
+Der er mange måder man kan tilføje data til QGIS på (se evt. guide ’Åbn data’). En hurtig og nem genvej til data i databasen, er via ’Tilføj lag’ menupunktet - her ligger vores fælles GIS data, skabt af de forskellige afdelinger i Kommunen.
+
+Nu skal du tilføje to lag som indeholder data om busstoppesteder (punkter), og busruter (linjer).
+
+**a.** Klik på menuen ’Tilføj lag’ øverst i vinduet, kør musen ned til ’VejogPark’, klik på ’Busstoppesteder_Frederiksberg_Movia’.  
+![tilfoej_lag](images/1_Quick_start_guide/tilfoej_lag.jpg)
+
+Nu ligger punktlaget (Busstoppesteder) i en gruppe (VejogPark) nederst i lagvinduet.
+
+**b.** Gentag processen med ’busruter_Frederiksberg_movia’.
+
+Nu ligger den også i gruppen ’VejogPark’.
+
+Lagene kan muligvis ikke ses i kortvinduet endnu, fordi ’VejogPark’ gruppen ligger under ’Grundkort’ gruppen i lagvinduet, og vil derfor også ligge under den i kortvinduet. Flyt gruppen til toppen af listen:
+
+**c.** Klik og hold knappen nede på gruppen ’VejogPark’ i lagvinduet og træk den til den blå linje er over gruppen ’Grundkort’.  
+![lag_raekkefoelge](images/1_Quick_start_guide/lag_raekkefoelge.jpg)
+
+![flyt_lag](images/1_Quick_start_guide/flyt_lag.jpg)
+
+Nu kan farvede punkter og linjer ses på kortet. I dette tilfælde vil vi også have punkterne ovenpå linjerne:
+
+**d.** Klik og holde på laget ’busruter...’ og træk den til den blå linje er over laget ’busstoppesteder...’ men stadig indenfor gruppen ’VejogPark’.
+
+**e.** Højreklik på laget og vælg ’Zoom til kortudsnit’.
+
+**f.** Gem projektet ved at tryk CTRL og S, eller
+ved at klikke på diskette ikonen ’Gem’.  
+![gem](images/1_Quick_start_guide/gem.jpg)
+
+<a name="stil"></a>
+
+###6. Ændring af lagenes stilart
+
+####Punkter
+
+**a.** I lagvinduet, dobbeltklik på navnet af laget ’busstoppesteder...’ (eller højreklikke på den og vælg ’egenskaber’).
+
+**b.** Sørg for at ’Stilart’ er valgt i listen til venstre (1).
+
+**c.** Klik en gang på ’Simpel markør’ (2)  
+![egenskaber1](images/1_Quick_start_guide/egenskaber1.jpg)
+
+Her kan du ændre på alle aspekter af punktet’s stil:
+**d.** Skift enheder til ’kortenheder’ i felt 3 og 4. (Se evt. faktaboks om måleenheder). Tast 10 i boksen ’Størrelse’, og 2 i ’Omkredsens bredde’.
+
+**e.** Vælg en anden form, f.eks. ’diamond’ (5).
+
+**f.** Ændre farven ved at klikke på knappen ved ’Fyld’ (6). Vælg f.eks. mørk rød.
+
+**g.** Ændre omkredsfarve, ’Ramme’ (7) til f.eks. mørk brun.
+
+**h.** Hvis du vil se ændringerne på kortet uden at lukke egenskabsvinduet, kan du klikke ’Udfør’ (8).
+
+**i.** Når du er færdig med at stilgive punkterne, klik OK (9).  
+![egenskaber2](images/1_Quick_start_guide/egenskaber2.jpg)
+
+**j.** Zoom lidt ind og ude for at se om du er tilfreds med resultatet - hold i tankerne kortet’s formål - i denne tilfæld er målet at producere et kort over busserne ved Frederiksberg Centret som kan printes i A4, så vælge en måleforhold omkring 1:4000 (1).  
+![1_4000](images/1_Quick_start_guide/1_4000.jpg)
+
+**k.** Gem projektet.
+
+####Linjer
+Gentage processen fra punkter, men vælg de følgende værdier:
+**l.** Dobbeltklik på laget ’busruter...’. Sørg for at ’Stilart’ er valgt i feltet til venstre (2).
+
+**m.** Indtast 7 i boksen ved ’Bredde’ (3).
+
+**n.** Skift til kortenheder (4).
+
+**o.** Skift farve til f.eks. lys orange (5).
+
+**p.** Tryk ’OK’.
+
+**q.** Gem projektet.  
+![linjer_egenskaber](images/1_Quick_start_guide/linjer_egenskaber.jpg)
+
+---
+> ####Faktaboks: Enheder
+> 
+> GIS programmer har 2 målenheder: *’Kortenheder’* og *mm/pixels/points*
+> 
+> ***Kortenheder*** (oftest meter) henviser til størrelse i den virkelige verden. F.eks. hvis en vejlinje er tegnet med 10 kortenheder, vil den vej altid se 10 m brede ude i forhold til andre elementer i kortet f.eks. bygninger, uanset om man zoomer ind og ude. **Kortenheder bruges oftest til kort som skal printes - enten på papir, eller til en pdf. De er også nemmest at styre.**
+> 
+> Kortenheder = 10m  
+> ![kortenheder_10m](images/1_Quick_start_guide/kortenheder_10m.jpg)
+> 
+> Kortenheder = 10m  
+> ![kortenheder_10m_alt](images/1_Quick_start_guide/kortenheder_10m_alt.jpg)
+> 
+> ***Andre enheder*** (i QGIS er det mm, eller punkter for tekst) henviser til størrelse på skærmen. F.eks. hvis en vejlinje er tegnet med 10 mm, vil den altid være 10 mm brede på skærmen (eller på papir). Men det betyder at når man er zoomet ind, så en bygning fylder hele skærmen, vil den 10 mm vej se meget smal ude. Hvis man zoomer helt ude til Kommune niveau, vil vejen stadig fylde kun 10 mm på skærmen, men vil nu dække bygninger m.m. i nærheden. **Andre enheder, som mm, bruges oftest til digitale kort, som man kan interagere med - zoom mm. De er mere fleksible.**
+> 
+> Andre enheder = 10mm  
+> ![andre_enheder_10mm](images/1_Quick_start_guide/andre_enheder_10mm.jpg)
+> 
+> Andre enheder = 10mm  
+> ![andre_enheder_10mm_alt](images/1_Quick_start_guide/andre_enheder_10mm_alt.jpg)
+> 
+> ---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
