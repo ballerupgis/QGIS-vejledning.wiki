@@ -1,8 +1,8 @@
-Indhold:
+**Indhold:**
 I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. Helt konkret vil du lære at:
 
 1. [Oprette et nyt projekt (kort)](#nytprojekt)
-2. [Indlejre et eksisterende kort som baggrund] (#baggrundskort)
+2. [Indlejre et eksisterende kort som baggrund](#baggrundskort)
 3. Åbne flere typer datalag
 4. Ændre stil på lagene
 5. Tilføje etiketter
@@ -23,9 +23,10 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 
 >**Kort:** En sammensætning af lag som giver en grafisk repræsentation af data, tilknyttet geografi (dvs, på Frederiksberg)
 
-<a name="nytprojekt" />
+***
 
-####1 Åbn ’QGIS Desktop’
+
+####1 Åbn ’QGIS Desktop’ <a name="nytprojekt"></a>
 
 Klik på ikonet på skrivebordet eller i menuen start
 
@@ -42,6 +43,7 @@ Vælg ’Projekt’ menu, og derefter ’Gem som...’
 **Husk at gemme regelmæssigt mens du arbejder.**
 
 <a name="baggrundskort" />
+
 ####3. Indlejr et baggrundskort
 Mangler beskrivelse
 
@@ -57,3 +59,5 @@ Vælg ’Berør, zoom og panorér’ væktøjet. Klik og hold knappen ned et ste
 Med ’Berør, zoom og panorér’ væktøjet, kan du bruge musens scrollknap for at zoom ind og ud. Hvis du ikke har en scroll knap, kan du vælge ’zoom ind’ eller ’zoom ud’ værktøjerne, og klik på kortet for at zoome.
 
 ![zoom](images/1_Quick_start_guide/zoom.jpg)
+
+<a name="baggrundskort"></a>
