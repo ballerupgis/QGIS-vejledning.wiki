@@ -1,1 +1,1 @@
-Her ligge alle filer, skærmdumps mv som bruges i wiki mv.
+Her ligger alle filer, skærmdumps mv som bruges i denne wiki.
