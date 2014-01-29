@@ -1,5 +1,7 @@
 **Indhold:**
-I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. Helt konkret vil du lære at:
+I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Frederiksberg Centret som kan printes i A4. 
+
+Helt konkret vil du lære at:
 
 1. [Oprette et nyt projekt (kort)](#nytprojekt)
 2. [Indlejre et eksisterende kort som baggrund](#baggrundskort)
@@ -10,6 +12,8 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 7. [Tilføje labels](#labels)
 
 I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emner mere dybtgående. Du behøver ikke læse disse, men de kan være med til at øge din forståelse for QGIS og GIS generelt.
+
+**Fed bogstaver** viser de handlinger som du skal udføre.
 
 ***
 > ####Vigtige QGIS begreber
@@ -28,15 +32,12 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 + Ved at ændre i det oprindelige kort, vises ændringerne automatisk i alle projekter som har kortet indlejret.
 ***
 
----
 <a name="nytprojekt"></a>
 
 ###1 Åbn ’QGIS Desktop’ 
 
 **a.** Klik på ikonet på skrivebordet eller i menuen start  
 ![Start QGIS](images/1_Quick_start_guide/start_qgis.png)
-
----
 
 ###2. Gem filen
 
@@ -48,8 +49,6 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 **Husk at gemme regelmæssigt mens du arbejder.**
 
 <a name="baggrundskort"></a>
-
----
 
 ###3. Indlejr et baggrundskort 
 Vi i IT og GIS har skabt baggrundskort til forskellige formål, for
@@ -88,8 +87,6 @@ Nu har du et gråt kort over Frederiksberg synligt i ’kortvinduet’, og en la
 
 **Husk:** indlejrede lag kan ikke redigeres. Navnene på indlejrede lag i lagvinduet er altid kursive, så man kan skelne mellem dem og redigerebare lag.
 
----
-
 <a name="navigation"></a>
 
 ###4. Navigation 
@@ -127,8 +124,6 @@ Så passer zoom automatisk til et niveau hvor hele gruppen, eller hele laget kan
 **i.** Klik på ’x’ for at gøre et lag eller gruppe usynlig i kortvinduet.  
 ![lagvinduet](images/1_Quick_start_guide/lagvinduet.jpg)
 
----
-
 <a name="tilføjlag"></a>
 
 ###5. Tilføj lag
@@ -162,8 +157,6 @@ Nu kan farvede punkter og linjer ses på kortet. I dette tilfælde vil vi også 
 **f.** Gem projektet ved at tryk CTRL og S, eller
 ved at klikke på diskette ikonen ’Gem’.  
 ![gem](images/1_Quick_start_guide/gem.jpg)
-
----
 
 <a name="stil"></a>
 
@@ -237,8 +230,6 @@ Gentage processen fra punkter, men vælg de følgende værdier:
 > ![andre_enheder_10mm_alt](images/1_Quick_start_guide/andre_enheder_10mm_alt.jpg)
 
 ***
-
----
 
 <a name="labels"></a>
 
@@ -325,11 +316,9 @@ Nu er kortet mere roligt at se på, så fjern ’A3’ kortet permanent:
 
 **z.** Gem projektet.
 
----
+**Nu er du færdig med at opsætte et kort, og kan fortsætte med den næste øvelse: ['Printguide'](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide "Øvelse 2 - QGIS - Printguide").**
 
-**Nu er du færdig med at opsætte et kort, og kan fortsætte med den næste øvelse: ['Printguide'](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide "Øvelse 2 - QGIS-Printguide").**
 
----
 
 
 
