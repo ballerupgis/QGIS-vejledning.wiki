@@ -12,9 +12,16 @@ I [del 1](#1) af denne guide vil du lære at:
 
 I [del 2](#2) vil du lære at:
 
-1. xxx
-2. yyy
-3. zzz
+1. [Oprette en tom printlayout](#tom_layout)
+2. [Ændre papirstørrelse](#papir_st)
+3. [Oprette gitter](#gitter)
+4. [Tilføje kort](#kort)
+5. [Tilføje overskrift](#overskrift)
+6. [Tilføje billede](#billede)
+7. [Tilføje signaturforklaring](#signatur)
+8. [Tilføje målestok](#målestok)
+9. [Tilføje oversigtskort](#oversigt)
+10. [Gemme en printskabelon](#print_skabelon)
 
 **Fed bogstaver** viser de handlinger som du skal udføre.
 
@@ -169,7 +176,7 @@ samme funktion fra ’Layout’ menuen.
 
 ##DEL 2
 
-<a name="tom layout"></a>
+<a name="tom_layout"></a>
 
 ###7. Opret nyt tomt layout
 
@@ -187,7 +194,7 @@ samme funktion fra ’Layout’ menuen.
 
 Nu er der et nyt vindue - det er dit tømt printlayout.
 
-<a name="papir st"></a>
+<a name="papir_st"></a>
 
 ###8. Vælg papirstørrelse:
 
@@ -227,7 +234,7 @@ Så er gitteret ikke så iøjnefaldende. Gitteret kommer ikke med i printet elle
 Og **husk** at ’Flyt elementindhold’ værktøjet flytter kortet **indenfor sin ramme**.  
 ![7_flyt_indhold](images/2_Printguide/7_flyt_indhold.jpg)
 
-<a name="oversigt"></a>
+<a name="overskrift"></a>
 
 ###11. Tilføj overskrift
 
@@ -373,7 +380,7 @@ Nu er der en farvede firkant som viser hvilke del af kommunen er vist i det ande
 **g.** Sæt et flyben ved ’Ramme’ (4) og sæt linjebredden til ’0,1’.  
 ![31_oversigt_egenskaber](images/2_Printguide/31_oversigt_egenskaber.jpg)
 
-<a name="print skabelon"></a>
+<a name="print_skabelon"></a>
 
 ###15. Printskabeloner
 
