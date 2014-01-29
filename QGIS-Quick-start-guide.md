@@ -5,10 +5,9 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 2. [Indlejre et eksisterende kort som baggrund](#baggrundskort)
 3. [Navigere i kortvinduet](#navigation)
 4. [Åbne datalag](#tilføjlag)
-4. [Ændre stil på lagene](#stil)
-5. Tilføje etiketter
-6. Oprette en printskabelon
-7. Printe som pdf
+5. [Ændre stil på lagene](#stil)
+6. [(Forskellen mellem 'kortenheder' og andre enheder)](#enheder)
+7. [Tilføje labels](#labels)
 
 I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emner mere dybtgående. Du behøver ikke læse disse, men de kan være med til at øge din forståelse for QGIS og GIS generelt.
 
@@ -210,6 +209,7 @@ Gentage processen fra punkter, men vælg de følgende værdier:
 **q.** Gem projektet.  
 ![linjer_egenskaber](images/1_Quick_start_guide/linjer_egenskaber.jpg)
 
+<a name="enheder"></a>
 ---
 > ####Faktaboks: Enheder
 > 
@@ -232,6 +232,96 @@ Gentage processen fra punkter, men vælg de følgende værdier:
 > ![andre_enheder_10mm_alt](images/1_Quick_start_guide/andre_enheder_10mm_alt.jpg)
 > 
 > ---
+
+---
+
+<a name="labels"></a>
+
+###7. Labels
+
+Labels er ofte besværligt at få til at se perfekte ude - hvor alle labels er synlige, læsebare, og placeret rigtige. Der er mange parametre som kan justeres, men man skal som regel gå lidt på kompromis.
+
+Når man tilføjer labels til et lag, hjælper det at vide hvilke informationer din data består af. Du kan se dataen, ved at åbne lagets ’attributtabel’.
+
+**a.** Sæt kortets måleforhold til 1:4000.  
+![maalforhold_1_4000](images/1_Quick_start_guide/maalforhold_1_4000.jpg)
+
+**b.** Højreklik på ’Busstoppesteder...’ (i lagvinduet), og vælge ’Åbn attributtabel’. Alternativt, klik på ikonen i øverste bjælke (laget skal være valgt i lagvinduet).  
+![aabn_attribut](images/1_Quick_start_guide/aabn_attribut.jpg)
+![aabn_attribut_ikon](images/1_Quick_start_guide/aabn_attribut_ikon.jpg)
+
+Her skal du ikke gøre andet end at kigge: I tabelen kan du se hvilke attributer busstoppesteders punkter har. Læg mærk til at der er en kolonne i den højre side af tabelen (brug nederste scrollbaren til at se resten af tabellen), som hedder ’name’ - det er passende at bruge som label.
+
+**c.** Luk attributtabellen.  
+
+####Vælg labels:
+
+**d.** Dobbeltklik på laget ’busstoppesteder...’ for at åbne ’Lag-egenskaber’ vinduet.
+
+**e.** Vælg ’Labels’ i venstre felt (1)
+
+**f.** Sæt et flyben ved ’Sæt label på dette lag med’ (2).
+
+**g.** Vælg ’name’ (kolonnen i attributtabellen) fra dropdownlisten (3).
+
+**h.** Sørg for at ’Tekst’ er valgt i den miderste felt (4).
+
+**i.** Tryk ’Udfør’ for at se hvordan labels ser ud nu.  
+![egenskaber_labels1](images/1_Quick_start_guide/egenskaber_labels1.jpg)
+
+Hvis din zoom er stadigvæk 1:4000, er de nok lidt svært at læse.  
+![labels_eksempel1](images/1_Quick_start_guide/labels_eksempel1.jpg)
+
+####Ændre tekstens udseende:
+
+**j.** Skift ’Font’ til Verdana (5)
+
+**k.** Sæt 'Størrelse' til 15, og skift fra ’punkter’ til ’kortenheder’ (6)
+
+**l.** Skift ’Farve’ til mørkebrun (7)
+
+**m.** Tryk ’Udfør’ for at se hvordan labels ser ud nu.  
+![labels_eksempel2](images/1_Quick_start_guide/labels_eksempel2.jpg)
+
+**n.** Vælg ’Buffer’ fra den miderste felt (8).
+
+**o.** Sæt flyben ved ’Tegn tekstbuffer’ (9).
+
+**p.** Sæt ’Størrelse’ til at være 2,5 og ’kortenheder’ (10)
+
+**q.** Flyt slider, eller tast ’40’ ved ’Transparens’ (11).
+
+**r.** Tryk ’Udfør’  
+![egenskaber_labels2](images/1_Quick_start_guide/egenskaber_labels2.jpg)
+
+####Ændre tekstens placering:
+
+**s.** Vælg ’Placering’ fra den miderste felt (1).
+
+**t.** Sæt ’Afstand’ til ’6’ og ’kortenheder’ (2).
+
+**u.** Tryk ’OK’ (3).  
+![egenskaber_labels3](images/1_Quick_start_guide/egenskaber_labels3.jpg)
+
+**v.** Gem projektet.
+
+Nu har du et kort som viser linjedata, punktdata og har labels. Men den er forvirrende at se på - det var måske et dårlig valg af baggrundskort.  
+![buskort1](images/1_Quick_start_guide/buskort1.jpg)
+
+**w.** Gentag trin 3: ’Indlejr et baggrundskort’, men denne gang vælg ’Grundkort_A4_Grå’. Den kan ses i bunden af lagvinduet.
+
+**x.** Sluk for visning af ’Grundkort grå A3’ ved at fjern flybenet fra ved siden af gruppens navn.  
+![sluk_lag](images/1_Quick_start_guide/sluk_lag.jpg)
+
+Nu er kortet mere roligt at se på, så fjern ’A3’ kortet permanent:  
+![buskort2](images/1_Quick_start_guide/buskort2.jpg)
+
+**y.** Højreklik lagets navn, og vælge ’Fjern’.
+
+**z.** Gem projektet.
+
+**Nu er du færdig med at opsætte et kort, og kan fortsætte med den næste øvelse: ['Printguide'](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide "Øvelse 2 - QGIS-Printguide").**
+
 
 
 
