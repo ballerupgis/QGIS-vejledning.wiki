@@ -12,7 +12,6 @@ I denne guide vil du skabe et kort som viser busstoppesteder og busruter ved Fre
 I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emner mere dybtgående. Du behøver ikke læse disse, men de kan være med til at øge din forståelse for QGIS og GIS generelt.
 
 ***
-
 > ####Vigtige QGIS begreber
 
 >**Projekt:** Et QGISprojekt er en fil som fortæller programmet hvad det skal vise når det åbner. Det indeholder ikke selv kortdata, men information om hvor QGIS skal finde det (f.eks. R-drev), og hvordan det skal styles (f.eks. blå prikker), og meget mere. Det er denne filtype du vil gemme til og åbne fra, når du arbejder med QGIS.
@@ -29,6 +28,7 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 + Ved at ændre i det oprindelige kort, vises ændringerne automatisk i alle projekter som har kortet indlejret.
 ***
 
+---
 <a name="nytprojekt"></a>
 
 ###1 Åbn ’QGIS Desktop’ 
@@ -86,11 +86,11 @@ Hvis der ikke er et kort synlig i vinduet efter et par sekunder:
 Nu har du et gråt kort over Frederiksberg synligt i ’kortvinduet’, og en laggruppe i ’lagvinduet’.  
 ![kort_og_lagvinduet](images/1_Quick_start_guide/kort_og_lagvinduet.jpg)
 
->Husk: indlejrede lag kan ikke redigeres. Navnene på indlejrede lag i lagvinduet er altid kursive, så man kan skelne mellem dem og redigerebare lag.
-
-<a name="navigation"></a>
+**Husk:** indlejrede lag kan ikke redigeres. Navnene på indlejrede lag i lagvinduet er altid kursive, så man kan skelne mellem dem og redigerebare lag.
 
 ---
+
+<a name="navigation"></a>
 
 ###4. Navigation 
 
@@ -128,6 +128,7 @@ Så passer zoom automatisk til et niveau hvor hele gruppen, eller hele laget kan
 ![lagvinduet](images/1_Quick_start_guide/lagvinduet.jpg)
 
 ---
+
 <a name="tilføjlag"></a>
 
 ###5. Tilføj lag
@@ -161,6 +162,8 @@ Nu kan farvede punkter og linjer ses på kortet. I dette tilfælde vil vi også 
 **f.** Gem projektet ved at tryk CTRL og S, eller
 ved at klikke på diskette ikonen ’Gem’.  
 ![gem](images/1_Quick_start_guide/gem.jpg)
+
+---
 
 <a name="stil"></a>
 
@@ -210,7 +213,9 @@ Gentage processen fra punkter, men vælg de følgende værdier:
 ![linjer_egenskaber](images/1_Quick_start_guide/linjer_egenskaber.jpg)
 
 <a name="enheder"></a>
----
+
+***
+
 > ####Faktaboks: Enheder
 > 
 > GIS programmer har 2 målenheder: *’Kortenheder’* og *mm/pixels/points*
@@ -230,8 +235,8 @@ Gentage processen fra punkter, men vælg de følgende værdier:
 > 
 > Andre enheder = 10mm  
 > ![andre_enheder_10mm_alt](images/1_Quick_start_guide/andre_enheder_10mm_alt.jpg)
-> 
-> ---
+
+***
 
 ---
 
@@ -320,9 +325,11 @@ Nu er kortet mere roligt at se på, så fjern ’A3’ kortet permanent:
 
 **z.** Gem projektet.
 
+---
+
 **Nu er du færdig med at opsætte et kort, og kan fortsætte med den næste øvelse: ['Printguide'](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide "Øvelse 2 - QGIS-Printguide").**
 
-
+---
 
 
 
