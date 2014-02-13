@@ -1,3 +1,6 @@
+Af: **Saskia Gooding**, Frederiksberg Kommune  
+Med bidrag fra:
+
 **Indhold:**
 
 Udeover at åben data fra ’Tilføj lag’ menuen, som blev beskrevet i ’Quick Start Guide’, kan du bruge de følgende metoder. Punkt 2, 3 og 5 er især relevante hvis du skal veksle data med f.eks. eksterne konsulenter.

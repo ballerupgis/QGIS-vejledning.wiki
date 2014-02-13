@@ -1,3 +1,6 @@
+Af: **Saskia Gooding**, Frederiksberg Kommune  
+Med bidrag fra:
+
 **Indhold:**
 Der er uendelige mange valgmuligheder når man laver et printlayout. Denne guide gennemgår første en hurtig, enkelt opsætning baserede på en eksisterende printskabelon. Derefter vil den forklare  nogle af de mange andre muligheder.
 
