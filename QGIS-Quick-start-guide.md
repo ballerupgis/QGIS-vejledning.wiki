@@ -21,6 +21,8 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 ***
 > ####Vigtige QGIS begreber
 
+>Se også **\Oevelse\_data\GIS\_data\_diagram.pdf** og **GIS_sammenligning.pdf**
+> 
 >**Projekt:** Et QGISprojekt er en fil som fortæller programmet hvad det skal vise når det åbner. Det indeholder ikke selv kortdata, men information om hvor QGIS skal finde det (f.eks. R-drev), og hvordan det skal styles (f.eks. blå prikker), og meget mere. Det er denne filtype du vil gemme til og åbne fra, når du arbejder med QGIS.
 
 >**Lag:** Eller datalag eller kortlag. Et element, eller samling af elementer som vises i QGIS, og kan redigeres. F.eks. et punktlag med træer.
@@ -60,15 +62,13 @@ Disse kan bruges som færdiglavede kort, som baggrund
 til andre data, eller til at tegne efter når man opretter nye
 objekter.
 
-QGIS projekterne findes her: XXX
-
 **a.** Vælg ’Lag’ menu, og derefter ’Indlejr lag og grupper...’  
 ![Indlejr lag](images/1_Quick_start_guide/indlejr.jpg)
 
 **b.** Klik på ’...’  
 ![punkter](images/1_Quick_start_guide/punkter.jpg)
 
-**c.** Vælg ’Gundkort_A3_Grå...’ og klik på ’Åbn’  
+**c.** Navigere til mappen: **\Oevelse_data**. Vælg ’Gundkort_A3_Grå...’ og klik på ’Åbn’  
 ![grundkort_A3](images/1_Quick_start_guide/grundkort_A3.jpg)
 
 **d.** Klik én gang på ’Gundkort grå A3’ og klik på ’OK’.  
@@ -135,12 +135,13 @@ Der er mange måder man kan tilføje data til QGIS på (se evt. guide ’Åbn da
 
 Nu skal du tilføje to lag som indeholder data om busstoppesteder (punkter), og busruter (linjer).
 
-**a.** Klik på menuen ’Tilføj lag’ øverst i vinduet, kør musen ned til ’VejogPark’, klik på ’Busstoppesteder_Frederiksberg_Movia’.  
+***NB: skal omskrives, lagene er i mappen \Oevelse_data\layers***  
+**a.** Klik på menuen ’Tilføj lag’ øverst i vinduet, kør musen ned til ’VejogPark’, klik på ’Busstoppesteder’.  
 ![tilfoej_lag](images/1_Quick_start_guide/tilfoej_lag.jpg)
 
 Nu ligger punktlaget (Busstoppesteder) i en gruppe (VejogPark) nederst i lagvinduet.
 
-**b.** Gentag processen med ’busruter_Frederiksberg_movia’.
+**b.** Gentag processen med ’busruter’.
 
 Nu ligger den også i gruppen ’VejogPark’.
 
@@ -153,7 +154,7 @@ Lagene kan muligvis ikke ses i kortvinduet endnu, fordi ’VejogPark’ gruppen 
 
 Nu kan farvede punkter og linjer ses på kortet. I dette tilfælde vil vi også have punkterne ovenpå linjerne:
 
-**d.** Klik og holde på laget ’busruter...’ og træk den til den blå linje er over laget ’busstoppesteder...’ men stadig indenfor gruppen ’VejogPark’.
+**d.** Klik og holde på laget ’busruter...’ og træk den til den blå linje er over laget ’busstoppesteder’ men stadig indenfor gruppen ’VejogPark’.
 
 **e.** Højreklik på laget og vælg ’Zoom til kortudsnit’.
 
@@ -167,7 +168,7 @@ ved at klikke på diskette ikonen ’Gem’.
 
 ####Punkter
 
-**a.** I lagvinduet, dobbeltklik på navnet af laget ’busstoppesteder...’ (eller højreklikke på den og vælg ’egenskaber’).
+**a.** I lagvinduet, dobbeltklik på navnet af laget ’busstoppesteder’ (eller højreklikke på den og vælg ’egenskaber’).
 
 **b.** Sørg for at ’Stilart’ er valgt i listen til venstre (1).
 
@@ -195,7 +196,7 @@ Her kan du ændre på alle aspekter af punktet’s stil:
 
 ####Linjer
 Gentage processen fra punkter, men vælg de følgende værdier:
-**l.** Dobbeltklik på laget ’busruter...’. Sørg for at ’Stilart’ er valgt i feltet til venstre (2).
+**l.** Dobbeltklik på laget ’busruter’. Sørg for at ’Stilart’ er valgt i feltet til venstre (2).
 
 **m.** Indtast 7 i boksen ved ’Bredde’ (3).
 
@@ -245,7 +246,7 @@ Når man tilføjer labels til et lag, hjælper det at vide hvilke informationer 
 **a.** Sæt kortets måleforhold til 1:4000.  
 ![maalforhold_1_4000](images/1_Quick_start_guide/maalforhold_1_4000.jpg)
 
-**b.** Højreklik på ’Busstoppesteder...’ (i lagvinduet), og vælge ’Åbn attributtabel’. Alternativt, klik på ikonen i øverste bjælke (laget skal være valgt i lagvinduet).  
+**b.** Højreklik på ’Busstoppesteder’ (i lagvinduet), og vælge ’Åbn attributtabel’. Alternativt, klik på ikonen i øverste bjælke (laget skal være valgt i lagvinduet).  
 ![aabn_attribut](images/1_Quick_start_guide/aabn_attribut.jpg)
 ![aabn_attribut_ikon](images/1_Quick_start_guide/aabn_attribut_ikon.jpg)
 
@@ -255,7 +256,7 @@ Her skal du ikke gøre andet end at kigge: I tabelen kan du se hvilke attributer
 
 ####Vælg labels:
 
-**d.** Dobbeltklik på laget ’busstoppesteder...’ for at åbne ’Lag-egenskaber’ vinduet.
+**d.** Dobbeltklik på laget ’busstoppesteder’ for at åbne ’Lag-egenskaber’ vinduet.
 
 **e.** Vælg ’Labels’ i venstre felt (1)
 

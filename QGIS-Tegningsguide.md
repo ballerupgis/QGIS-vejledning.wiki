@@ -24,17 +24,16 @@ Disse shape filer kan enten indeholde punkter, linjer eller polygoner, men ikke 
 
 
 ###1. Åbn data
-**a.** Kopier mappen 'Shape filer' (R:/GIS/QGIS_kort/Undervisning) til dit skrivebord.
+**a.** Åbn QGIS.
 
-**b.** Åbn QGIS.
+**b.** Indlejr baggrundskortet 
+**\Oevelse\_data\Lokalplan\_opsaetning.qgs** (Lag menu - indlejr lag og grupper).
 
-**c.** Indlejr baggrundskortet ’Grundkort_enkelt_teknisk’ (Lag menu - indlejr lag og grupper).
+**c.** Åbn shape filerne **\Oevelse_data\layers\tegn_linjer.shp** og **tegn_polygoner.shp**  (Lag menu - Tilføj vektorlag).
 
-**d.** Åbn de 2 .shp filer som er i mappen på dit skrivebord (Lag menu - Tilføj vektorlag).
+**d.** Zoom til kortudsnit.
 
-**e.** Evt. zoom til kortudsnit.
-
-**f.** Evt. giv vektorlagene en ny stil så de er nemme at se på baggrundskortet (tykkere/mørkere linjer).  
+**e.** Giv vektorlagene en ny stil så de er nemme at se på baggrundskortet (tykkere/mørkere linjer).  
 ![gem som](images/4_Tegningsguide/1_vektor_lag.jpg)
 
 <a name="opret"></a>

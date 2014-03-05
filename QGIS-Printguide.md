@@ -42,7 +42,7 @@ Lidt som autocad, har QGIS et andet vindue hvori man forbereder et kort til prin
 
 Printskabeloner er færdiglavede printlayouts som du kan bruge med alle dine kort.
 
-**a.** Åbn projektfilen ’Lokalplan_opsætning’.
+**a.** Åbn projektfilen **’\Oevelse\_data\Lokalplan\_opsætning’**.
 
 **b.** Klik på ikonet ’Layoutstyring’.  
 ![1_layoutstyring](images/2_Printguide/1_layoutstyring.jpg)
@@ -54,7 +54,7 @@ Opret en ny printlayout med en eksisterende skabelon:
 
 **c.** I dropdownlisten (1) vælg ’Specifik’ (det betyder at du vil vælge en skabelon).
 
-**d.** Klik på ’...’ (2), navigere frem til skabelonfilen: ’printskabelon_lokalplan.qpt’ og klik ’Åbn’.
+**d.** Klik på ’...’ (2), navigere frem til skabelonfilen: **'\Oevelse\_data\print\_composer\lokalplan.qpt’** og klik ’Åbn’.
 
 **e.** Klik ’Tilføj’ (3).
 

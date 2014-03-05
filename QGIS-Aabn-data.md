@@ -22,7 +22,7 @@ I løbet af guiden vil der være **grå tekster**, som forklarer specifikke emne
 <a name="filformater"></a>
 ###1. GIS grafik- og filformater
 
-(Se evt. diagrammet ’GIS Data’)
+(Se også **\Oevelse\_data\GIS\_data\_diagram.pdf** og **GIS_sammenligning.pdf**)
 
 I bund og grund, bruger GIS (og de fleste grafik programmer) to måder at repræsenterer data grafisk: Vektor og Raster (se faktaboks [’Vektor vs Raster’](#vekras)). Det er godt at forstår forskelle da man skal oft vide om en fil er vektor eller raster for at åbne den i QGIS.
 
@@ -40,7 +40,8 @@ Det er det oftest brugt form for data i vores GIS arbejde.
 >**Rastergrafik** er opbygget af et gitter bestående af millioner pixels (foto). Det giver et højt detaljeniveau, men skalerer ikke pænt.  
 Det bruges primær til orthofoto.
 
->![1_vek_ras](images/3_Aabn_data/1_vek_ras.gif)  
+>![1
+>vek_ras](images/3_Aabn_data/1_vek_ras.gif)  
 Billede fra: http://kelseypromo.com/CatalogEngine/GeneralInfo.cfm?ProgramID=2476
 
 <a name="aabn_mappe"></a>
@@ -49,9 +50,9 @@ Billede fra: http://kelseypromo.com/CatalogEngine/GeneralInfo.cfm?ProgramID=2476
 **a.** Klik på ’Tilføj rasterlag’.  
 ![4_raster](images/3_Aabn_data/4_raster.jpg)
 
-**b.** Naviger frem til R:\GIS\Ortofoto\2013_Foraar.
+**b.** Naviger frem til dine ortofoto.
 
-**c.** Vælg ’Frederiksberg_2013_RGB.ecw’ i vinduet (1).
+**c.** Vælg ’x.ecw’ i vinduet (1).
 
 **d.** Klik ’Åbn’ (2).  
 ![5_aabn](images/3_Aabn_data/5_aabn.jpg)
@@ -98,7 +99,7 @@ Nu er der raster data synligt i kortvinduet og i lagvinduet.
 
 **c.** Ved ’Filtype’ vælg ’Alle filer’ (2).
 
-**d.** Naviger frem til R:\GIS\MapInfo_Data\Vej_Park (her er der både Tab og Shape filer).
+**d.** Naviger frem til **\Oevelse_data\layers** (her er der både Tab og Shape filer).
 Det ser ude som om der rigtig mange filer, og mange med det samme navn (se faktaboks ’Filtyper’).
 
 **e.** I stedet for ’Alle filer’, vælg ’Mapinfo-fil...’ ved ’Filtype’ (2).
