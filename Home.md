@@ -6,13 +6,15 @@ Vælg de enkelte vejledninger nedenfor til at komme igang hvis du er helt ny, el
 
 **[Download materialerne til øvelserne her.](https://github.com/kosgis/QGIS-vejledning/archive/master.zip)**
 
-[1. Quick start guide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Quick-start-guide)
+[1. Videovejledninger](www.google.dk)
 
-[2. Print guide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide)
+[2. Quick start guide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Quick-start-guide)
 
-[3. Åbn data](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Aabn-data)
+[3. Print guide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Printguide)
 
-[4. Tegningsguide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Tegningsguide)
+[4. Åbn data](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Aabn-data)
+
+[5. Tegningsguide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Tegningsguide)
 
 **Hvis du er intereseret i at bidrag til denne QGIS Wiki, kan du læse om [mulighederne her](https://github.com/kosgis/QGIS-vejledning/wiki/Bidrag-QGISwiki).**
 
