@@ -6,7 +6,7 @@ Vælg de enkelte vejledninger nedenfor til at komme igang hvis du er helt ny, el
 
 **[Download materialerne til øvelserne her.](https://github.com/kosgis/QGIS-vejledning/archive/master.zip)**
 
-[1. Videovejledninger](www.google.dk)
+[1. Videovejledninger](https://github.com/ballerupgis/QGIS-vejledning/wiki/videovejledning)
 
 [2. Quick start guide](https://github.com/kosgis/QGIS-vejledning/wiki/QGIS-Quick-start-guide)
 
