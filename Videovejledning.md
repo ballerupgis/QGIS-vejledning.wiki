@@ -12,7 +12,7 @@
 
 * [Printlayout]()
 
-* [Opret nyt lag (Dan lag)]()
+* [Opret nyt lag (dan lag)]()
 
 * [Tegn]()
 
