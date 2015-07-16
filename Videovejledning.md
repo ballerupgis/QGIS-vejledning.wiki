@@ -2,7 +2,7 @@
 
 * [Tilføj og fjern lag](https://www.youtube.com/watch?v=5VfoP64HrFg)
 
-* [Infoknappen](https://www.youtube.com/watch?v=Lnx3sfrv8f4)
+* [Infoknappen](https://www.youtube.com/watch?v=RVJIas4girY)
 
 * [Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)
 
