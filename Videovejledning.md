@@ -14,7 +14,7 @@
 
 * [Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)
 
-* [Tegn]()
+* [Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)
 
 * [Tabeller og attributter]()
 
