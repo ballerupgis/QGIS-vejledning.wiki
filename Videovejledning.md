@@ -12,6 +12,8 @@
 
 * [Printlayout]()
 
+* [Opret nyt lag (Dan lag)]()
+
 * [Tegn]()
 
 * [Tabeller og attributter]()
