@@ -1,4 +1,4 @@
-**Her finder du videovejledninger til QGIS.**
+**Her finder du videovejledninger til QGIS 2.8**
 
 * [Tilføj og fjern lag](https://www.youtube.com/watch?v=5VfoP64HrFg)
 
