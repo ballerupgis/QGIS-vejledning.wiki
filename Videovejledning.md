@@ -4,7 +4,7 @@
 
 * [Infoknappen](https://www.youtube.com/watch?v=Lnx3sfrv8f4)
 
-* [Navigation](https://www.youtube.com/watch?v=p70j5oHNS-I)
+* [Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)
 
 * [Adresse & matrikelsøgning]()
 
