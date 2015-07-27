@@ -19,3 +19,11 @@
 * [Tabeller og attributter]()
 
 * [Stilart/Tematisering](https://www.youtube.com/watch?v=HSxtuK1Nyls)
+
+* [Tilføj lag direkte fra datadasen]()
+
+* [Tabeller og attributter](https://www.youtube.com/watch?v=LxoYXtouaXU)
+
+* [Installer et Plugin]()
+
+* [Åben og gem shape-filer]()
