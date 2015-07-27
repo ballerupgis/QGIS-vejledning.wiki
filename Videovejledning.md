@@ -16,11 +16,9 @@
 
 * [Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)
 
-* [Tabeller og attributter]()
-
 * [Stilart/Tematisering](https://www.youtube.com/watch?v=HSxtuK1Nyls)
 
-* [Tilføj lag direkte fra datadasen]()
+* [Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)
 
 * [Tabeller og attributter](https://www.youtube.com/watch?v=LxoYXtouaXU)
 
