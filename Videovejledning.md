@@ -20,7 +20,7 @@
 
 * [Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)
 
-* [Tabeller og attributter](https://www.youtube.com/watch?v=LxoYXtouaXU)
+* [Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)
 
 * [Installer et Plugin]()
 
