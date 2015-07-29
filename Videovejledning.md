@@ -7,6 +7,9 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Lag synligt/usynligt](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m57s)
 
 **[Infoknappen](https://www.youtube.com/watch?v=RVJIas4girY)**
+* [Mål en linje](https://www.youtube.com/watch?v=RVJIas4girY&t=0m12s)
+* [Mål et areal](https://www.youtube.com/watch?v=RVJIas4girY&t=0m48s)
+* [Mål en vinkel](https://www.youtube.com/watch?v=RVJIas4girY&t=1m16s)
 
 **[Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)**
 * [Zoom ind/ud](https://www.youtube.com/watch?v=09UcBmw3UqA&t=0m10s)
