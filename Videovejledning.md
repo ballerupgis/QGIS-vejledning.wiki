@@ -1,5 +1,5 @@
 ## Her finder du videovejledninger til QGIS 2.8
-Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul ned i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57).
+Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul ned i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57). Videorne kan også ses samlet op denne [playliste](https://www.youtube.com/watch?v=_OchTtRFWs8&list=PLfg4eksb3j7f4wzSWHtEfJevRWIrSKPYJ) 
 
 **[Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)**
 * [Tilføj lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m23s)
@@ -36,6 +36,9 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Flyt geometri](https://www.youtube.com/watch?v=An20TnZaMFU&t=1m51s)
 
 **[Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)**
+* [Åben tabel](https://www.youtube.com/watch?v=BQlX8nFaBJA&t=0m34s)
+* [Zoom til valgte rækker](https://www.youtube.com/watch?v=BQlX8nFaBJA&t=2m34s)
+* [Vælg rækker vha. udtryk](https://www.youtube.com/watch?v=BQlX8nFaBJA&t=2m56s)
 
 **[Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)**
 
