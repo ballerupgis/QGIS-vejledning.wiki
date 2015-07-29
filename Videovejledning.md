@@ -1,7 +1,7 @@
 ## Her finder du videovejledninger til QGIS 2.8
 Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul ned i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57).
 
-### [Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)
+**[Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)**
 * [Tilføj lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m23s)
 * [Fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m39s)
 * [Lag synligt/usynligt](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m57s)
@@ -20,6 +20,13 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 **[Måleværktøj](https://www.youtube.com/watch?v=1GBDAFk-XsQ)**
 
 **[Printlayout](https://www.youtube.com/watch?v=tLBfe1jgIt0)**
+* [Gem kortvinduet som billede](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=0m00s)
+* [Lav printlayout vha. printskabelon](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=0m51s)
+* [Egenskaber for de forskellige elementer i kortet](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=2m40s)
+* [Ændring af tekst i tekstboks](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=3m24s)
+* [Ændring af tegnforklaring](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=3m54s)
+* [Ændring af kortudsnit og zoomniveau (skala)](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=4m47s)
+* [Lav pdf/print kortet](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=6m09s)
 
 **[Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)**
 
