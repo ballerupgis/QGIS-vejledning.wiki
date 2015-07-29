@@ -41,8 +41,8 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Vælg rækker vha. udtryk](https://www.youtube.com/watch?v=BQlX8nFaBJA&t=2m56s)
 
 **[Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)**
-**[Kategoriserede stilart (Farv efter tekst-attribut i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=0m49s)**
-**[Gradueret stilart (Farv efter tal-værdi i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=2m10s)**
+* [Kategoriserede stilart (Farv efter tekst-attribut i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=0m49s)
+* [Gradueret stilart (Farv efter tal-værdi i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=2m10s)
 
 **[Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)**
 
