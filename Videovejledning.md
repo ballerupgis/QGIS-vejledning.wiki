@@ -1,4 +1,5 @@
 **Her finder du videovejledninger til QGIS 2.8**
+Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul ned i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57).
 
 * [Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)
 
@@ -16,11 +17,11 @@
 
 * [Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)
 
-* [Stilart/Tematisering](https://www.youtube.com/watch?v=HSxtuK1Nyls)
+* [Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)
+
+* [Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)
 
 * [Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)
-
-* [Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)
 
 * [Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)
 
