@@ -8,24 +8,24 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 
 **[Infoknappen](https://www.youtube.com/watch?v=RVJIas4girY)**
 
-* [Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)
+**[Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)**
 
-* [Adresse & matrikelsøgning](https://www.youtube.com/watch?v=If0gplhHJGw)
+**[Adresse & matrikelsøgning](https://www.youtube.com/watch?v=If0gplhHJGw)**
 
-* [Måleværktøj](https://www.youtube.com/watch?v=1GBDAFk-XsQ)
+**[Måleværktøj](https://www.youtube.com/watch?v=1GBDAFk-XsQ)**
 
-* [Printlayout](https://www.youtube.com/watch?v=tLBfe1jgIt0)
+**[Printlayout](https://www.youtube.com/watch?v=tLBfe1jgIt0)**
 
-* [Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)
+**[Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)**
 
-* [Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)
+**[Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)**
 
-* [Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)
+**[Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)**
 
-* [Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)
+**[Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)**
 
-* [Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)
+**[Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)**
 
-* [Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)
+**[Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)**
 
-* [Åben og gem shape-filer](https://www.youtube.com/watch?v=3KucpAMfSvM)
+**[Åben og gem shape-filer](https://www.youtube.com/watch?v=3KucpAMfSvM)**
