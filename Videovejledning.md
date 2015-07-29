@@ -49,5 +49,5 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 **[Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)**
 
 **[Åben og gem shape-filer](https://www.youtube.com/watch?v=3KucpAMfSvM)**
-[Åben/tilføj shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m00s)
-[Gem shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m41s)
+* [Åben/tilføj shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m00s)
+* [Gem shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m41s)
