@@ -3,9 +3,10 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 
 **[Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)**
 * [Tilføj lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m23s)
+* [Fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m39s)
+* [Lag synligt/usynligt](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m57s)
 
-
-* [Infoknappen](https://www.youtube.com/watch?v=RVJIas4girY)
+**[Infoknappen](https://www.youtube.com/watch?v=RVJIas4girY)**
 
 * [Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)
 
