@@ -22,6 +22,6 @@
 
 * [Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)
 
-* [Installer et Plugin]()
+* [Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)
 
 * [Åben og gem shape-filer]()
