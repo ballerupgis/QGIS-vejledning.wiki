@@ -1,5 +1,5 @@
 ## Her finder du videovejledninger til QGIS 2.8
-Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul ned i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57). Videorne kan også ses samlet op denne [playliste](https://www.youtube.com/watch?v=_OchTtRFWs8&list=PLfg4eksb3j7f4wzSWHtEfJevRWIrSKPYJ) 
+Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul nede i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57). Videorne kan også ses samlet på denne [playliste](https://www.youtube.com/watch?v=_OchTtRFWs8&list=PLfg4eksb3j7f4wzSWHtEfJevRWIrSKPYJ) 
 
 **[Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)**
 * [Tilføj lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m23s)
@@ -41,9 +41,13 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Vælg rækker vha. udtryk](https://www.youtube.com/watch?v=BQlX8nFaBJA&t=2m56s)
 
 **[Stilart/Tematisering](https://www.youtube.com/watch?v=0K-PaX4kjEs)**
+**[Kategoriserede stilart (Farv efter tekst-attribut i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=0m49s)**
+**[Gradueret stilart (Farv efter tal-værdi i kolonne)](https://www.youtube.com/watch?v=0K-PaX4kjEs&t=2m10s)**
 
 **[Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)**
 
 **[Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)**
 
 **[Åben og gem shape-filer](https://www.youtube.com/watch?v=3KucpAMfSvM)**
+[Åben/tilføj shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m00s)
+[Gem shape-lag](https://www.youtube.com/watch?v=3KucpAMfSvM&t=0m41s)
