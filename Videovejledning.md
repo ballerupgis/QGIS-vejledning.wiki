@@ -25,4 +25,4 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 
 * [Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)
 
-* [Åben og gem shape-filer]()
+* [Åben og gem shape-filer](https://www.youtube.com/watch?v=3KucpAMfSvM)
