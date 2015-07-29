@@ -10,7 +10,7 @@
 
 * [Måleværktøj](https://www.youtube.com/watch?v=1GBDAFk-XsQ)
 
-* [Printlayout]()
+* [Printlayout](https://www.youtube.com/watch?v=tLBfe1jgIt0)
 
 * [Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)
 
