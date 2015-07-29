@@ -1,5 +1,5 @@
 ## Her finder du videovejledninger til QGIS 2.8
-Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul nede i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57). Videorne kan også ses samlet på denne [playliste](https://www.youtube.com/watch?v=_OchTtRFWs8&list=PLfg4eksb3j7f4wzSWHtEfJevRWIrSKPYJ) 
+Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket gøres på det lille tandhjul nede i højre hjørne. I beskrivelsen på nogle af videoerne er der angivet overskrifter, som man kan springe til når der trykkes på tidspunktet (eg. 00:57). Videorne kan også ses samlet på denne [playliste](https://www.youtube.com/watch?v=_OchTtRFWs8&list=PLfg4eksb3j7f4wzSWHtEfJevRWIrSKPYJ). 
 
 **[Tilføj og fjern lag](https://www.youtube.com/watch?v=_OchTtRFWs8)**
 * [Tilføj lag](https://www.youtube.com/watch?v=_OchTtRFWs8&t=0m23s)
