@@ -31,6 +31,9 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 **[Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)**
 
 **[Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)**
+* [Tegn en geometri (tilføj objekt)](https://www.youtube.com/watch?v=An20TnZaMFU&t=0m025s)
+* [Ændring af knudepunkter i polygonet (knudeværktøj)](https://www.youtube.com/watch?v=An20TnZaMFU&t=1m11s)
+* [Flyt geometri](https://www.youtube.com/watch?v=An20TnZaMFU&t=1m51s)
 
 **[Tabeller og attributter](https://www.youtube.com/watch?v=BQlX8nFaBJA)**
 
