@@ -29,6 +29,7 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Lav pdf/print kortet](https://www.youtube.com/watch?v=tLBfe1jgIt0&t=6m09s)
 
 **[Opret nyt lag (dan lag)](https://www.youtube.com/watch?v=JCwFZ2SOoLU)**
+* [Lav tabelstruktur (kolonnetitler)](https://www.youtube.com/watch?v=JCwFZ2SOoLU&t=0m17s)
 
 **[Tegn](https://www.youtube.com/watch?v=An20TnZaMFU)**
 * [Tegn en geometri (tilføj objekt)](https://www.youtube.com/watch?v=An20TnZaMFU&t=0m025s)
