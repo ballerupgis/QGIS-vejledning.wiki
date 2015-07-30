@@ -14,7 +14,7 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Zoom ind/ud](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=0m10s)
 * [Zoom til lag](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=0m39s)
 * [Fuld zoom (zoom til alle lag)](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=1m15s)
-* [Spring til forrige/næste zoom](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=1m315s)
+* [Spring til forrige/næste zoom](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=1m35s)
 * [Panorer (flyt kort)](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=2m01s)
 
 **[Adresse & matrikelsøgning](https://www.youtube.com/watch?v=If0gplhHJGw)**
