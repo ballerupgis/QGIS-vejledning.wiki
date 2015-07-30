@@ -10,10 +10,12 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 * [Opsætning af infoværktøj](https://www.youtube.com/watch?v=RVJIas4girY&t=0m24s)
 * [Afledte informationer og links](https://www.youtube.com/watch?v=RVJIas4girY&t=1m12s)
 
-**[Navigation](https://www.youtube.com/watch?v=09UcBmw3UqA)**
-* [Zoom ind/ud](https://www.youtube.com/watch?v=09UcBmw3UqA&t=0m10s)
-* [Zoom til lag](https://www.youtube.com/watch?v=09UcBmw3UqA&t=0m39s)
-* [Fuld zoom (zoom til alle lag)](https://www.youtube.com/watch?v=09UcBmw3UqA&t=1m15s)
+**[Navigation](https://www.youtube.com/watch?v=S9NqNeXFvhY)**
+* [Zoom ind/ud](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=0m10s)
+* [Zoom til lag](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=0m39s)
+* [Fuld zoom (zoom til alle lag)](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=1m15s)
+* [Spring til forrige/næste zoom](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=1m315s)
+* [Panorer (flyt kort)](https://www.youtube.com/watch?v=S9NqNeXFvhY&t=2m01s)
 
 **[Adresse & matrikelsøgning](https://www.youtube.com/watch?v=If0gplhHJGw)**
 * [Adressesøgning](https://www.youtube.com/watch?v=If0gplhHJGw&t=0m00s)
