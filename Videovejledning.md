@@ -59,3 +59,10 @@ Videoerne kan med fordel sættes på høj opløsning (HD) på YouTube, hvilket g
 **[Tilføj lag direkte fra datadasen](https://www.youtube.com/watch?v=wuBhhNSgzKY)**
 
 **[Installer et Plugin](https://www.youtube.com/watch?v=NuRjbJjKmyE)**
+
+**[Rumlig/spatiel forespørgsel (tæl antallet af punkter indenfor polygon)](https://www.youtube.com/watch?v=xstkqxlfvw0)**
+* [Find pluginet](https://www.youtube.com/watch?v=xstkqxlfvw0&t=0m05s)
+* [Udvælg geometri hvor der tælles indenfor](https://www.youtube.com/watch?v=xstkqxlfvw0&t=1m11s)
+* [Lav nyt lag med valgte punkter](https://www.youtube.com/watch?v=xstkqxlfvw0&t=1m57s)
+* [Vis valgte punkter i tabel](https://www.youtube.com/watch?v=xstkqxlfvw0&t=2m21s)
+
